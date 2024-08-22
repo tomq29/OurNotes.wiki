@@ -20,3 +20,10 @@ https://ui.mantine.dev
 
 Юра рекомендовал
 https://www.passportjs.org/
+
+
+
+***
+
+штучка которая что то шлет на email
+https://nodemailer.com/
